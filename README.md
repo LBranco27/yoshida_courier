@@ -31,7 +31,9 @@ Yoshida Courier only accesses `mail.google.com`, `app.slack.com` and `mail.proto
 
 Yoshida is the half-elf postal worker in *The Dragon, the Hero, and the Courier* (竜と勇者と配達人), written and illustrated by **Gregorius Yamada**. The popup features a colored version of Yamada’s drawing.
 
-I recommend the manga for the way Yamada turns a mail route into a fantasy quest. [Read the first chapter in Japanese on Shueisha’s Tonari no Young Jump](https://tonarinoyj.jp/episode/13932016480028986116).
+I chose Yoshida as the theme for this project because I love the manga and it felt natural for an extension that tells you when you have unread mail and messages.
+
+I recommend the manga for its blend of adventure and slice-of-life storytelling, its rich worldbuilding, and Yamada’s writing on medieval history.
 
 ## License
 
