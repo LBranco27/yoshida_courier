@@ -1,0 +1,4 @@
+_tasks/
+images/*
+!images/popup-light_generated.png
+!images/settings_generated.png

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Yoshida Courier</title>
+    <link rel="stylesheet" href="popup.css">
+    <script type="module" src="popup.js"></script>
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="brand">
+        <svg class="seal" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor"
+             stroke-linecap="round" stroke-linejoin="round">
+          <path stroke-width="2.4" d="M5 5Q22 3 43 5L44 42Q25 45 5 43Q3 24 5 5Z"/>
+          <path stroke-width="2.2" d="M15 13l19-.5M24 9l-.5 9m-6.5.5 14-.5M18 22l12-.5-.3 6-11.5.4z
+            M16.5 32l15-.4-.5 9-14.2.2zm7.3.4-.1 8m-6.8-4.1 14.4-.2"/>
+        </svg>
+        <div><p class="eyebrow">IDAZIG POST OFFICE</p><h1>Yoshida Courier</h1></div>
+      </div>
+      <button id="settings-toggle" type="button" aria-controls="settings" aria-expanded="false"
+              aria-label="Settings" title="Settings">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor"
+             stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+          <g class="gear">
+            <path d="M10 2h4l.6 2.8 2.3 1.3 2.7-.9 2 3.5-2.1 1.9v2.8l2.1 1.9-2 3.5-2.7-.9-2.3 1.3L14 22h-4l-.6-2.8-2.3-1.3-2.7.9-2-3.5 2.1-1.9v-2.8L2.4 8.7l2-3.5 2.7.9 2.3-1.3Z"/>
+            <circle cx="12" cy="12" r="3.5"/>
+          </g>
+          <path class="close" d="M5 5l14 14M19 5 5 19"/>
+        </svg>
+      </button>
+      <div class="dispatch" aria-live="polite">
+        <strong id="total" hidden></strong>
+        <span id="total-label">Checking open tabs…</span>
+      </div>
+    </header>
+    <div id="load-error" role="alert" hidden>
+      <div class="card-head">
+        <p>Could not read open tabs.</p>
+        <button id="retry" class="secondary" type="button">Try again</button>
+      </div>
+    </div>
+    <main>
+      <p class="notice" id="status" role="status" aria-live="polite" hidden></p>
+      <section id="settings" hidden>
+        <h2 class="service-label">Gmail filters</h2>
+        <div id="filters"></div>
+      </section>
+      <section id="services" aria-label="Courier stops" aria-busy="true">
+        <p class="empty">Reading open tabs…</p>
+      </section>
+    </main>
+  </body>
+</html>

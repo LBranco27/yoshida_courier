@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Yoshida Courier",
+  "version": "1.0.0",
+  "description": "See what’s unread in the Gmail, Slack, and Proton Mail tabs you already have open.",
+  "minimum_chrome_version": "106",
+  "permissions": ["scripting", "storage"],
+  "host_permissions": [
+    "https://mail.google.com/*",
+    "https://app.slack.com/*",
+    "https://mail.proton.me/*"
+  ],
+  "background": { "service_worker": "worker.js", "type": "module" },
+  "action": {
+    "default_title": "Yoshida Courier",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "envelope16_generated.png", "32": "envelope32_generated.png" }
+  },
+  "icons": { "32": "envelope32_generated.png", "128": "envelope128_generated.png" },
+  "content_scripts": [{
+    "matches": [
+      "https://mail.google.com/mail*",
+      "https://mail.google.com/a/*",
+      "https://app.slack.com/client/*",
+      "https://mail.proton.me/*"
+    ],
+    "js": ["model.js", "gmail.js", "content.js"]
+  }]
+}
